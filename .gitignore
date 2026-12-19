@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# outputs written by a run in the repository root
+/sensitivity.csv
+/sensitivity_perihelion.png
