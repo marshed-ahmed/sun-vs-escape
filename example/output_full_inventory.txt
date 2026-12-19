@@ -1,0 +1,27 @@
+Validation: all checks passed
+Launched mass: 1.2544e+09 kg (448,000 tHM x 1.4 x 2.0)
+Dive perihelion: 1.609e+09 m = 2.31 R_sun (567,712 miles above the surface)
+
+Quantity                                              Escape        Sun dive
+Heliocentric energy change (MJ/kg)                    +443.6          -434.1
+Delta-v at 1 AU (km/s)                               +12.337         -25.439
+Angular momentum after burn (x h0)                     1.414           0.146
+Mass ratio, 1 AU burn alone                             16.4           318.8
+Delta-v from LEO (km/s)                                 8.75           19.96
+Min. energy from surface (MJ/kg)                       138.7           386.1
+Propellant per kg payload (kg)                          60.2           773.9
+Total energy change (J)                           +5.564e+17      -5.446e+17
+Total momentum change (kg m/s)                    +1.548e+13      -3.191e+13
+Total angular momentum change (kg m^2/s)          +2.315e+24      -4.774e+24
+Total propellant (million t)                            75.5           970.8
+
+Dive orbit period: 131.2 days (returns to 1 AU each orbit)
+
+Wrote sensitivity.csv
+
+Packaging factor sensitivity (world propellant, million t):
+  packaging 1.5: escape    56.6   dive   728.1
+  packaging   2: escape    75.5   dive   970.8
+  packaging   3: escape   113.2   dive  1456.2
+  packaging   5: escape   188.7   dive  2427.0
+Wrote sensitivity_perihelion.png
